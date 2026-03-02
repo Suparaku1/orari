@@ -1,0 +1,19 @@
+{
+  "name": "Sistemi i Menaxhimit të Orarit - Shkolla Profesionale Elbasan",
+  "short_name": "Orari SPE",
+  "description": "Sistemi i menaxhimit të orarit dhe lejeve për Shkollën Profesionale Elbasan",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#3b82f6",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    }
+  ],
+  "categories": ["education", "productivity"],
+  "lang": "sq"
+}
